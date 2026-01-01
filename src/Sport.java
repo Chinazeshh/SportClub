@@ -7,18 +7,22 @@ public class Sport {
         this.athletes_number = athletes_number;
     }
     public String getName() {
+
         return name;
     }
 
     public void setName(String name) {
+
         this.name = name;
     }
 
     public int getAthletes_number() {
+
         return athletes_number;
     }
 
     public void setAthletes_number(int athletes_number) {
+
         this.athletes_number = athletes_number;
     }
 
